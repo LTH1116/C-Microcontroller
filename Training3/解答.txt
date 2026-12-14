@@ -1,0 +1,86 @@
+【T3_1_1】
+①b	0x1FFFE004	20
+②p	0x1FFFE008 	0x1FFFE000
+
+【T3_1_2】
+#include <stdio.h>
+int main(void){
+    int *p;
+    int a;
+    int b;
+    int c;
+
+    a=10;
+    b=20;
+    p=&b;
+
+    c=*p;
+
+    printf("a 0x%x",&a);　		/* 変数のアドレス */
+    printf("\tsize=%d",sizeof a);　	/* 変数のサイズ　*/
+    printf("\t%d\n",a);		        /* 変数の値 */
+
+    printf①("b 0x%x",&b);
+    printf②("\tsize=%d",sizeof b);
+    printf③("\t%d\n",b);
+    
+    printf④("c 0x%x",&c);
+    printf⑤("\tsize=%d",sizeof c);
+    printf⑥("\t%d\n",c);
+
+    printf⑦("p 0x%x",&p);
+    printf⑧("\tsize=%d",sizeof p);
+    printf⑨("\t0x%x\n",p);
+}
+
+①a	0x1FFFE000	10		4byte
+②b	0x1FFFE004	20		4byte
+③c	0x1FFFE008	20		4byte
+④p	0x1FFFE00C	0x1FFFE004	4byte
+
+【T3_1_3】
+『T3_1_3問題集_概略フロー.pdf』
+①スイッチで選んだパターンの最初にする。
+②パターンの位置
+③戻り値を返す。
+
+『T3_1_3問題集_詳細フロー.pdf』
+①
+選択したSWのパターン設定
+tabel_address = LED_pattern_data[sw]
+Table_max = array_index[sw]
+i = 0
+Save_sw = sw
+
+②
+i == Table_max ?
+
+③YES
+パターンの先頭アドレスに戻す
+
+tabel_address =
+LED_pattern_data[sw]
+
+i = 0
+
+④NO
+次のアドレスへ移動
+
+tabel_address++
+i++
+
+⑤
+500ms待ち
+delay_ms(500)
+
+⑥SW判断
+SW = 0	//SW0
+SW = 1	//SW1
+SW = 2	//SW2
+SW = 3	//SW3
+SW = -1	//SW_off
+
+
+
+
+
