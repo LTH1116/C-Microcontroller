@@ -1,0 +1,12 @@
+.\objects\drv_adc.o: ..\drv\drv_adc.c
+.\objects\drv_adc.o: ..\drv\mcu.h
+.\objects\drv_adc.o: ..\drv\mb9a310l.h
+.\objects\drv_adc.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\core_cm3.h
+.\objects\drv_adc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\drv_adc.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\drv_adc.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\drv_adc.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\drv_adc.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\mpu_armv7.h
+.\objects\drv_adc.o: ..\src\system_mb9af31x.h
+.\objects\drv_adc.o: ..\drv\drv_adc.h
+.\objects\drv_adc.o: ..\drv\drv_common.h
