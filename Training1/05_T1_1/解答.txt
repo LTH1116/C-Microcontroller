@@ -1,0 +1,13 @@
+【04_初級①関数_詳細フローチャート_問題】
+①init
+②delay_ms関数コール(第一引数：遅延時間変数)
+③delay_ms関数コール(第一引数：遅延時間変数)
+
+【05_初級①関数_ソースコード_問題】
+①init
+②init();
+③delay_ms(period);
+④delay_ms(period);
+⑤void init(void)
+
+【06_初級①関数_発展問題】
