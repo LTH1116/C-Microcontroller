@@ -1,0 +1,16 @@
+--cpu Cortex-M3
+".\objects\main.o"
+".\objects\system_mb9af31x.o"
+".\objects\startup_mb9af31x.o"
+".\objects\misc_asm.o"
+".\objects\misc.o"
+".\objects\init.o"
+".\objects\drv_adc.o"
+".\objects\drv_basetimer.o"
+".\objects\drv_dualtimer.o"
+".\objects\drv_gpio.o"
+".\objects\drv_uart.o"
+--strict --scatter ".\Objects\U-CAN ARMboard.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\U-CAN ARMboard.map" -o ".\Objects\U-CAN ARMboard.axf"
