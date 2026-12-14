@@ -1,0 +1,12 @@
+.\objects\drv_gpio.o: ..\drv\drv_gpio.c
+.\objects\drv_gpio.o: ..\drv\mcu.h
+.\objects\drv_gpio.o: ..\drv\mb9a310l.h
+.\objects\drv_gpio.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\core_cm3.h
+.\objects\drv_gpio.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\drv_gpio.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\drv_gpio.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\drv_gpio.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\drv_gpio.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\mpu_armv7.h
+.\objects\drv_gpio.o: ..\src\system_mb9af31x.h
+.\objects\drv_gpio.o: ..\drv\drv_gpio.h
+.\objects\drv_gpio.o: ..\drv\drv_common.h
