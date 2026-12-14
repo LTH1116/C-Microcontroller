@@ -1,2 +1,0 @@
-# C-Microcontroller
-Microcontroller Project
