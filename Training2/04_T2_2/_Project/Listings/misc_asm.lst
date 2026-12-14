@@ -1,0 +1,112 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000         ;/******************************************************
+                       ******************************************************
+    2 00000000         ; *
+    3 00000000         ; *  System      U-CAN Microcomputer board misc library 
+                       implementation file
+    4 00000000         ; *
+    5 00000000         ; *  Copyright (c) 2017 U-CAN, INC.
+    6 00000000         ; *
+    7 00000000         ; *-----------------------------------------------------
+                       -------------------------------------------------------
+    8 00000000         ; *
+    9 00000000         ; *  FileName: misc_asm.s
+   10 00000000         ; *
+   11 00000000         ; ******************************************************
+                       ******************************************************/
+   12 00000000         
+   13 00000000         ;/*+++++++++++++++++++++++++++++++++++++++++++++++++++++
+                       ++++++++++++++++++++++++++++++++++++++++++++++++++++++
+   14 00000000         ; *
+   15 00000000         ; * Name:        delay_us Software delay in micro second
+                       
+   16 00000000         ; *
+   17 00000000         ; * Synopsis: void delay_us(unsigned int period)
+   18 00000000         ; *
+   19 00000000         ; * Function: 1.Wait for the value (us) specified by the
+                        argument
+   20 00000000         ; *    However, do not wait when the argument is 0
+   21 00000000         ; *
+   22 00000000         ; *+++++++++++++++++++++++++++++++++++++++++++++++++++++
+                       +++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+   23 00000000         
+   24 00000000                 AREA             |.text|, CODE, READONLY
+   25 00000000         delay_us
+                               PROC
+   26 00000000                 EXPORT           delay_us             [WEAK]
+   27 00000000 2800            CMP              r0,#0
+   28 00000002 D005            BEQ              _return_delay_us
+   29 00000004         
+   30 00000004         _lp_delay_1us
+   31 00000004 F04F 010D       MOV              r1,#13
+   32 00000008         _lp_delay
+   33 00000008 1E49            SUBS             r1,r1,#1
+   34 0000000A D1FD            BNE              _lp_delay
+   35 0000000C         
+   36 0000000C 1E40            SUBS             r0,r0,#1
+   37 0000000E D1F9            BNE              _lp_delay_1us
+   38 00000010         
+   39 00000010         _return_delay_us
+   40 00000010 4770            BX               lr
+   41 00000012                 ENDP
+   42 00000012         
+   43 00000012                 END
+Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M3 --apcs=interw
+ork --depend=.\objects\misc_asm.d -o.\objects\misc_asm.o -I.\RTE\_U-CAN_ARMboar
+d_template -IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include -IC:\Keil_v
+5\ARM\PACK\Keil\FM3Basic_DFP\1.1.1\Device\Include\MB9A310A --predefine="__EVAL 
+SETA 1" --predefine="__UVISION_VERSION SETA 529" --predefine="_RTE_ SETA 1" --p
+redefine="MB9AF311M SETA 1" --list=.\listings\misc_asm.lst ..\src\misc_asm.s
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+.text 00000000
+
+Symbol: .text
+   Definitions
+      At line 24 in file ..\src\misc_asm.s
+   Uses
+      None
+Comment: .text unused
+_lp_delay 00000008
+
+Symbol: _lp_delay
+   Definitions
+      At line 32 in file ..\src\misc_asm.s
+   Uses
+      At line 34 in file ..\src\misc_asm.s
+Comment: _lp_delay used once
+_lp_delay_1us 00000004
+
+Symbol: _lp_delay_1us
+   Definitions
+      At line 30 in file ..\src\misc_asm.s
+   Uses
+      At line 37 in file ..\src\misc_asm.s
+Comment: _lp_delay_1us used once
+_return_delay_us 00000010
+
+Symbol: _return_delay_us
+   Definitions
+      At line 39 in file ..\src\misc_asm.s
+   Uses
+      At line 28 in file ..\src\misc_asm.s
+Comment: _return_delay_us used once
+delay_us 00000000
+
+Symbol: delay_us
+   Definitions
+      At line 25 in file ..\src\misc_asm.s
+   Uses
+      At line 26 in file ..\src\misc_asm.s
+Comment: delay_us used once
+5 symbols
+339 symbols in table

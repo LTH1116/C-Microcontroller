@@ -1,0 +1,23 @@
+【04_中級②文字列_詳細フローチャート_問題】
+①"HELLO!"
+②local_buf
+③iniput_table[count]の値をjudge_dataに代入
+④local_buf[buf_index]
+⑤buf_indexを1加算
+⑥local_buf
+
+【05_中級②文字列_ソースコード_問題】
+①"HELLO!"
+②local_buf
+③judge_data = input_table[count]
+④ASCII_NUM0
+⑤ASCII_NUM9
+⑥local_buf[buf_index]
+⑦buf_index++
+⑧local_buf
+
+【06_中級②文字列_単体テスト仕様書_問題】
+→Excelに記載
+
+【07_中級②文字列_発展問題】
+
